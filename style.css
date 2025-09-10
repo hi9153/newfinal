@@ -8,14 +8,14 @@ img{
 }
 .hero-image{
   background: url("images/tiki-removebg-preview.png") ;
-  height: 200px;
+  height: 352px;
   background-position: center;
   background-repeat: no-repeat;
   background-size: cover;
 }
 
 .hero-text{
-  color: black;
+  color: whitesmoke;
   position: absolute;
   text-align: center;
   top: 180px;
@@ -30,6 +30,7 @@ img{
   width: 80%;
   margin: auto;
   margin-top: 40px;
+  color: white;
 }
 
 .info{
@@ -39,7 +40,8 @@ font-size: 1.25em;
 .three-column{
   display: grid;
   grid-template-columns: repeat(3, 1fr);
-  gap: 100px;
+  gap: 50px;
+  width: 100px;
   margin: auto;
   margin-top: 40px;
   margin-bottom: 50px;
@@ -55,4 +57,11 @@ font-size: 1.25em;
 .card-text{
   text-align: center;
   color:whitesmoke;
-} 
+}  
+
+
+.body{
+  background-color: black;
+  gap: 0px;
+}
+
