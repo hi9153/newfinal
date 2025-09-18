@@ -1,67 +1,92 @@
-*{
-  font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+/* Basic styles for body and main content */
+body {
+  font-family: sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #000000;
+  font-size: 1.5rem;
 }
 
-img{
-  width: 100%;
-  border-radius: 5px;
+main {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
 }
-.hero-image{
-  background: url("images/tiki-removebg-preview.png") ;
-  height: 352px;
-  background-position: center;
-  background-repeat: no-repeat;
+
+/* Hero image styling */
+.hero-image {
+  width: 100%;
+  height: 300px; 
+  background-image: url('images/tiki-removebg-preview.png'); 
   background-size: cover;
+  background-position: center;
+  margin-bottom: 40px;
 }
 
-.hero-text{
-  color: whitesmoke;
-  position: absolute;
-  text-align: center;
-  top: 180px;
+
+.character-card {
+  display: flex;
+  flex-direction: column; 
+  margin-bottom: 40px;
+  background-color: #fff;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.character-card figure {
+  margin: 0;
+}
+
+.character-card img {
   width: 100%;
-  font-size: 4rem;
+  height: auto;
+  border-radius: 8px;
 }
 
-.two-column{
-  display: grid;
-  grid-template-columns: 1fr 3fr;
-  gap: 50px;
-  width: 80%;
-  margin: auto;
-  margin-top: 40px;
-  color: white;
+.character-card .info {
+  padding: 20px 0;
 }
 
-.info{
-font-size: 1.25em;  
+/* Media query for larger screens (e.g., desktops) */
+@media (min-width: 768px) {
+  .character-card {
+      flex-direction: row; 
+  }
+
+  .character-card figure {
+      flex: 1;
+      padding-right: 20px;
+  }
+
+  .character-card .info {
+      flex: 2;
+      padding: 0;
+  }
 }
 
-.three-column{
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 50px;
-  width: 100px;
-  margin: auto;
-  margin-top: 40px;
-  margin-bottom: 50px;
+
+.three-column {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+  width: 100%;
 }
 
-.card{
-  background-color: blue;
-  width: 60%;
-  margin: 20px;
-  margin-top: auto;
-}
-
-.card-text{
+.card {
+  flex: 1 1 250px; /* Allows cards to grow and shrink, and wrap to new lines */
+  background-color: #ffffff;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(255, 255, 255, 0.1);
   text-align: center;
-  color:whitesmoke;
-}  
-
-
-.body{
-  background-color: black;
-  gap: 0px;
 }
+
+.card img {
+  max-width: 250px;
+  height: auto;
+  border-radius: 8px;
+}
+
 
